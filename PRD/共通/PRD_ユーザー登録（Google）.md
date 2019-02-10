@@ -21,6 +21,7 @@ LotusCodes ではユーザーに紐づく情報を管理するため、ユーザ
  - ユーザー登録後、そのユーザーはログイン状態になる。
 
 # そのほかの技術的要求 / Other Technical Requirements
+ - PC/スマートフォンから利用できる。
  - Google の OAuth 機能を利用する。
  - ブラウザのセッションには、Google の Consumer Key, Consumer Secret Key は保存せず、DBに保存する。
  - Google ログインのたびに DB に保存した Consumer Key や Consumer Secret Key を更新する。
