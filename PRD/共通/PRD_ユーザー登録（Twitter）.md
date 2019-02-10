@@ -26,7 +26,7 @@ LotusCodes ではユーザーに紐づく情報を管理するため、ユーザ
  - Twitter ログインのたびに DB に保存した Consumer Key や Consumer Secret Key を更新する。
    - Twitter 側のアプリケーション削除によって、Consumer Key や Consumer Secret Key は変更されるため
  - Twitter の権限は、Read のみを利用する。
- - ゆくゆく、ユーザーアカウントに Twitterアカウント／Googleアカウントを紐づけて、そちらでもログインできる想定で実装する。
+ - ゆくゆく、ユーザーアカウントに メールアドレス・パスワード／Googleアカウントを紐づけて、そちらでもログインできる想定で実装する。
 
 # スコープ / Scope
 ## 開発対象としない機能
