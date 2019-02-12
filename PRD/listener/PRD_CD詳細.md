@@ -17,7 +17,7 @@ TODO:
   - タイトル
   - アーティスト情報
 参考画像
-![](wiki/images/1.png)
+![](LotusCodes/wiki/images/1.png)
 
  - リスナーができる操作一覧
    - 楽曲データのダウンロード(PCのみ)
