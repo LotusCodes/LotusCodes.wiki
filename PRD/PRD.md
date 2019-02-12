@@ -31,7 +31,7 @@ LotusCodes では、PRD を書いて読み合わせることで、コミュニ�
  - [PRD_CDコード登録](PRD_CDコード登録)
  - [PRD_購入したCD一覧](PRD_購入したCD一覧)
  - [PRD_オンラインプレイヤー](PRD_オンラインプレイヤー)
- - [PRD_CD詳細](/wiki/リスナー/PRD_CD詳細)
+ - [PRD_CD詳細](PRD_CD詳細)
  - [PRD_サークルのCD一覧](PRD_サークルのCD一覧)
 
 ## クリエイター向け
