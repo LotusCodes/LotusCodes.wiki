@@ -17,7 +17,7 @@ TODO:
   - タイトル
   - アーティスト情報
 参考画像
-![](wiki/listener/PRD_CD詳細1.png)
+![](wiki/images/1.png)
 
  - リスナーができる操作一覧
    - 楽曲データのダウンロード(PCのみ)
